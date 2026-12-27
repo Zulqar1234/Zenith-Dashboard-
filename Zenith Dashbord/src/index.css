@@ -1,0 +1,193 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-zenith-bg: #0a0a0c;
+  --color-zenith-sidebar: #101013;
+  --color-zenith-card: #121216;
+  --color-zenith-input: #09090c;
+  --color-zenith-border: #1e1e25;
+  --color-zenith-accent: #ff4d52;
+  --color-zenith-accent-hover: #ff6166;
+  --color-zenith-gold: #facc15;
+  --color-zenith-green: #22c55e;
+}
+
+@layer base {
+  html {
+    background-color: #0a0a0c;
+    color: #ffffff;
+    font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    margin: 0;
+    background-color: #0a0a0c;
+    color: #ffffff;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    font-family: inherit;
+  }
+}
+
+.dashboard-module-content {
+  min-width: 0;
+}
+
+.dashboard-module-content > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.dashboard-module-content .space-y-4 > .section-card:not(:last-child),
+.dashboard-module-content .space-y-5 > .section-card:not(:last-child),
+.dashboard-module-content .space-y-6 > .section-card:not(:last-child),
+.dashboard-module-content .space-y-8 > .section-card:not(:last-child) {
+  margin-block: 0 30px !important;
+}
+
+.dashboard-module-content .grid:has(> .section-card),
+.dashboard-module-content .flex:has(> .section-card) {
+  gap: 30px !important;
+}
+
+.dashboard-module-content input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]):not([type="file"]):not([type="hidden"]),
+.dashboard-module-content select {
+  min-height: 42px;
+}
+
+@media (max-width: 639px) {
+  .dashboard-module-content [class*="min-w-["] {
+    min-width: 0 !important;
+  }
+}
+
+/* Custom sleek dark scrollbars matching the reference screenshots */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d0d10;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #303038;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #44444f;
+}
+
+.sidebar-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar-scroll::-webkit-scrollbar-track {
+  background: #101013;
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb {
+  background: #34343c;
+  border-radius: 9999px;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Active sidebar item warm burgundy gradient */
+.nav-active-burgundy {
+  background: linear-gradient(90deg, rgba(168, 42, 52, 0.28) 0%, rgba(120, 28, 36, 0.16) 100%);
+  color: #ffffff;
+}
+
+.nav-hover-burgundy:hover {
+  background: linear-gradient(90deg, rgba(168, 42, 52, 0.24) 0%, rgba(120, 28, 36, 0.14) 100%);
+  color: #ffffff;
+}
+
+/* Gold glowing curve indicator for Custom Bot */
+.custom-bot-arc {
+  position: relative;
+}
+
+.custom-bot-arc::before {
+  content: "";
+  position: absolute;
+  left: -10px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 12px;
+  height: 36px;
+  border-left: 1.5px solid rgba(250, 204, 21, 0.55);
+  border-top-left-radius: 18px;
+  border-bottom-left-radius: 18px;
+  pointer-events: none;
+}
+
+/* Hero coral logo ambient radial glow */
+.zenith-hero-glow {
+  border: 2.5px solid #ff4d52;
+  box-shadow:
+    0 0 28px rgba(255, 77, 82, 0.28),
+    0 0 90px rgba(255, 77, 82, 0.14);
+}
+
+.zenith-hero-float {
+  animation: zenith-hero-float 3s ease-in-out infinite;
+}
+
+@keyframes zenith-hero-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .zenith-hero-float {
+    animation: none;
+  }
+}
+
+.zenith-icon-glow {
+  box-shadow: 0 0 22px rgba(255, 77, 82, 0.28);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes zenith-toast-shrink {
+  from {
+    width: 100%;
+  }
+  to {
+    width: 0%;
+  }
+}
+
+.toast-progress-bar {
+  animation: zenith-toast-shrink 3.8s linear forwards;
+}

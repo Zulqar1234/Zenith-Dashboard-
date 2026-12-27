@@ -1,0 +1,65 @@
+{
+  "team_mxvd6kuy_800576": {
+    "active": {
+      "d_deposit_1m:2026-12-20": {
+        "id": "d_deposit_1m",
+        "scope": "daily",
+        "period": "2026-12-20",
+        "progress": 100,
+        "accepted": true,
+        "readyToClaim": false
+      },
+      "d_games_10:2026-12-20": {
+        "id": "d_games_10",
+        "scope": "daily",
+        "period": "2026-12-20",
+        "progress": 0,
+        "accepted": true,
+        "readyToClaim": false
+      },
+      "d_active_3:2026-12-20": {
+        "id": "d_active_3",
+        "scope": "daily",
+        "period": "2026-12-20",
+        "progress": 1,
+        "accepted": true,
+        "readyToClaim": false
+      },
+      "w_deposit_10m:2026-W52": {
+        "id": "w_deposit_10m",
+        "scope": "weekly",
+        "period": "2026-W52",
+        "progress": 100,
+        "accepted": true,
+        "readyToClaim": false
+      },
+      "w_games_100:2026-W52": {
+        "id": "w_games_100",
+        "scope": "weekly",
+        "period": "2026-W52",
+        "progress": 0,
+        "accepted": true,
+        "readyToClaim": false
+      },
+      "w_balance_50m:2026-W52": {
+        "id": "w_balance_50m",
+        "scope": "weekly",
+        "period": "2026-W52",
+        "progress": 100,
+        "accepted": true,
+        "readyToClaim": false
+      }
+    },
+    "completed": {},
+    "dailyActive": {
+      "2026-12-20": [
+        "1378249225195880479"
+      ]
+    },
+    "weeklyActive": {
+      "2026-W52": [
+        "1378249225195880479"
+      ]
+    }
+  }
+}

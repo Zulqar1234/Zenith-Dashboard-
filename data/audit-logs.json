@@ -1,0 +1,552 @@
+[
+  {
+    "id": "aud-1798356253006-7e44",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Translator",
+    "actionType": "Add Translator Mapping",
+    "action": "Saved Translator configuration changes.",
+    "timestamp": "2026-12-27T07:24:13.006Z"
+  },
+  {
+    "id": "aud-1798356251721-nhws",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Translator",
+    "actionType": "Add Translator Mapping",
+    "action": "Saved Translator configuration changes.",
+    "timestamp": "2026-12-27T07:24:11.721Z"
+  },
+  {
+    "id": "aud-1798355420581-uihi",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Custom Bot",
+    "actionType": "Modify Bot Profile",
+    "action": "Modified bot profile (Zenith, dnd).",
+    "timestamp": "2026-12-27T07:10:20.582Z"
+  },
+  {
+    "id": "aud-1798354424120-oe9d",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Custom Bot",
+    "actionType": "Modify Bot Profile",
+    "action": "Saved Custom Bot configuration changes.",
+    "timestamp": "2026-12-27T06:53:44.120Z"
+  },
+  {
+    "id": "aud-1798353376385-c8cc",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Ticket System",
+    "actionType": "Update Global Ticket Settings",
+    "action": "Saved Ticket System configuration changes.",
+    "timestamp": "2026-12-27T06:36:16.385Z"
+  },
+  {
+    "id": "aud-1798352645541-1g6q",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "General",
+    "actionType": "Update General",
+    "action": "Saved General configuration changes.",
+    "timestamp": "2026-12-27T06:24:05.542Z"
+  },
+  {
+    "id": "aud-1798349382868-ff3w",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Sent message to channel.",
+    "timestamp": "2026-12-27T05:29:42.868Z"
+  },
+  {
+    "id": "aud-1798349382856-a3rg",
+    "guildId": "1581583840747454577",
+    "actor": "System",
+    "actorId": "",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Queued message \"A new user has arrived!\" to #1581583841611489406.",
+    "timestamp": "2026-12-27T05:29:42.856Z"
+  },
+  {
+    "id": "aud-1798349361667-x9qq",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Welcomer",
+    "actionType": "Update Welcomer Settings",
+    "action": "Saved Welcomer configuration changes.",
+    "timestamp": "2026-12-27T05:29:21.667Z"
+  },
+  {
+    "id": "aud-1798346182905-3w5g",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Sent message to channel.",
+    "timestamp": "2026-12-27T04:36:22.905Z"
+  },
+  {
+    "id": "aud-1798346182894-g13g",
+    "guildId": "1581583840747454577",
+    "actor": "System",
+    "actorId": "",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Queued message \"A new user has arrived!\" to #1581583841611489406.",
+    "timestamp": "2026-12-27T04:36:22.894Z"
+  },
+  {
+    "id": "aud-1798346174772-k841",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Sent message to channel.",
+    "timestamp": "2026-12-27T04:36:14.772Z"
+  },
+  {
+    "id": "aud-1798346174760-3x2f",
+    "guildId": "1581583840747454577",
+    "actor": "System",
+    "actorId": "",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Queued message \"A new user has arrived!\" to #1581583841611489406.",
+    "timestamp": "2026-12-27T04:36:14.760Z"
+  },
+  {
+    "id": "aud-1798346173643-5bo5",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Saved Message Builder configuration changes.",
+    "timestamp": "2026-12-27T04:36:13.643Z"
+  },
+  {
+    "id": "aud-1798346167203-85c8",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Welcomer",
+    "actionType": "Update Welcomer Settings",
+    "action": "Connected \"dawd\" as the server welcome message.",
+    "timestamp": "2026-12-27T04:36:07.203Z"
+  },
+  {
+    "id": "aud-1798288909200-fvhi",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Custom Bot",
+    "actionType": "Modify Bot Profile",
+    "action": "Modified bot profile (Zenith, dnd).",
+    "timestamp": "2026-12-26T12:41:49.200Z"
+  },
+  {
+    "id": "aud-1798288849163-48xv",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Custom Bot",
+    "actionType": "Modify Bot Profile",
+    "action": "Saved Custom Bot configuration changes.",
+    "timestamp": "2026-12-26T12:40:49.163Z"
+  },
+  {
+    "id": "aud-1798288288059-kf2s",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Sent message to channel.",
+    "timestamp": "2026-12-26T12:31:28.059Z"
+  },
+  {
+    "id": "aud-1798288287778-4b6z",
+    "guildId": "1581583840747454577",
+    "actor": "System",
+    "actorId": "",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Queued message \"A new user has arrived!\" to #1581583841611489406.",
+    "timestamp": "2026-12-26T12:31:27.778Z"
+  },
+  {
+    "id": "aud-1798288276115-a5tx",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Sent message to channel.",
+    "timestamp": "2026-12-26T12:31:16.115Z"
+  },
+  {
+    "id": "aud-1798288275843-x8it",
+    "guildId": "1581583840747454577",
+    "actor": "System",
+    "actorId": "",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Queued message \"A new user has arrived!\" to #1581583841611489406.",
+    "timestamp": "2026-12-26T12:31:15.843Z"
+  },
+  {
+    "id": "aud-1798288269147-dw0u",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Sent message to channel.",
+    "timestamp": "2026-12-26T12:31:09.147Z"
+  },
+  {
+    "id": "aud-1798288269135-4kfg",
+    "guildId": "1581583840747454577",
+    "actor": "System",
+    "actorId": "",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Queued message \"A new user has arrived!\" to #1581583841611489406.",
+    "timestamp": "2026-12-26T12:31:09.136Z"
+  },
+  {
+    "id": "aud-1798287509176-mjm2",
+    "guildId": "1584152281010409585",
+    "actor": "System",
+    "actorId": "",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Uploaded image \"2cb2ae60-4845-4edf-95a8-59f58b680a8e.webp\" (130 KB).",
+    "timestamp": "2026-12-26T12:18:29.176Z"
+  },
+  {
+    "id": "aud-1798287495775-k8ty",
+    "guildId": "1584152281010409585",
+    "actor": "System",
+    "actorId": "",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Uploaded image \"ca350ce7-951c-472a-b68a-33c6e48525fd.webp\" (104 KB).",
+    "timestamp": "2026-12-26T12:18:15.775Z"
+  },
+  {
+    "id": "aud-1798287476509-habl",
+    "guildId": "1584152281010409585",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Saved Message Builder configuration changes.",
+    "timestamp": "2026-12-26T12:17:56.509Z"
+  },
+  {
+    "id": "aud-1798287271246-fhg9",
+    "guildId": "1584152281010409585",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Saved Message Builder configuration changes.",
+    "timestamp": "2026-12-26T12:14:31.246Z"
+  },
+  {
+    "id": "aud-1798287251852-rxcq",
+    "guildId": "1584152281010409585",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Saved Message Builder configuration changes.",
+    "timestamp": "2026-12-26T12:14:11.852Z"
+  },
+  {
+    "id": "aud-1798287233031-spdl",
+    "guildId": "1584152281010409585",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Saved Message Builder configuration changes.",
+    "timestamp": "2026-12-26T12:13:53.031Z"
+  },
+  {
+    "id": "aud-1798287203810-q9h8",
+    "guildId": "1584152281010409585",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Saved Message Builder configuration changes.",
+    "timestamp": "2026-12-26T12:13:23.810Z"
+  },
+  {
+    "id": "aud-1798287112311-txdo",
+    "guildId": "1584152281010409585",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Saved template \"Welcome\".",
+    "timestamp": "2026-12-26T12:11:52.311Z"
+  },
+  {
+    "id": "aud-1798287108175-0duy",
+    "guildId": "1584152281010409585",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Created Embed Canvas template \"Welcome\".",
+    "timestamp": "2026-12-26T12:11:48.175Z"
+  },
+  {
+    "id": "aud-1798285863970-w9qf",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Sent message to channel.",
+    "timestamp": "2026-12-26T11:51:03.970Z"
+  },
+  {
+    "id": "aud-1798285863957-bud2",
+    "guildId": "1581583840747454577",
+    "actor": "System",
+    "actorId": "",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Queued message \"A new user has arrived!\" to #1581583841611489406.",
+    "timestamp": "2026-12-26T11:51:03.957Z"
+  },
+  {
+    "id": "aud-1798285862643-wkqw",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Saved Message Builder configuration changes.",
+    "timestamp": "2026-12-26T11:51:02.643Z"
+  },
+  {
+    "id": "aud-1798285855635-j1j4",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Created Embed Canvas template \"dawd\".",
+    "timestamp": "2026-12-26T11:50:55.635Z"
+  },
+  {
+    "id": "aud-1798285843177-v8w1",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Deleted saved template.",
+    "timestamp": "2026-12-26T11:50:43.177Z"
+  },
+  {
+    "id": "aud-1798285842473-bzsp",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Deleted saved template.",
+    "timestamp": "2026-12-26T11:50:42.473Z"
+  },
+  {
+    "id": "aud-1798285776097-yn46",
+    "guildId": "1581583840747454577",
+    "actor": "System",
+    "actorId": "",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Uploaded image \"ca350ce7-951c-472a-b68a-33c6e48525fd.webp\" (104 KB).",
+    "timestamp": "2026-12-26T11:49:36.098Z"
+  },
+  {
+    "id": "aud-1798285756475-xhup",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Saved Message Builder configuration changes.",
+    "timestamp": "2026-12-26T11:49:16.475Z"
+  },
+  {
+    "id": "aud-1798285754156-1amp",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Saved Message Builder configuration changes.",
+    "timestamp": "2026-12-26T11:49:14.157Z"
+  },
+  {
+    "id": "aud-1798285747584-lcwl",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Created CV2 Message template \"dawdawd\".",
+    "timestamp": "2026-12-26T11:49:07.584Z"
+  },
+  {
+    "id": "aud-1798285744231-6fev",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Deleted saved template.",
+    "timestamp": "2026-12-26T11:49:04.231Z"
+  },
+  {
+    "id": "aud-1798285738338-mxqq",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Created Embed template \"wdawd\".",
+    "timestamp": "2026-12-26T11:48:58.339Z"
+  },
+  {
+    "id": "aud-1798283628977-is68",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Created Embed Canvas template \"dadaw\".",
+    "timestamp": "2026-12-26T11:13:48.977Z"
+  },
+  {
+    "id": "aud-1798283602507-y1wh",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Commands",
+    "actionType": "Toggle Command State",
+    "action": "Saved Commands configuration changes.",
+    "timestamp": "2026-12-26T11:13:22.507Z"
+  },
+  {
+    "id": "aud-1798283554252-byeu",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Commands",
+    "actionType": "Toggle Command State",
+    "action": "Saved Commands configuration changes.",
+    "timestamp": "2026-12-26T11:12:34.253Z"
+  },
+  {
+    "id": "aud-1798283071749-hfb3",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Temp Voice",
+    "actionType": "Update Temp Voice",
+    "action": "Saved Temp Voice configuration changes.",
+    "timestamp": "2026-12-26T11:04:31.749Z"
+  },
+  {
+    "id": "aud-1798282920239-r1sx",
+    "guildId": "1584152281010409585",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Custom Bot",
+    "actionType": "Modify Bot Profile",
+    "action": "Saved Custom Bot configuration changes.",
+    "timestamp": "2026-12-26T11:02:00.239Z"
+  },
+  {
+    "id": "aud-1798282511520-a4t3",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Media Channels",
+    "actionType": "Channel Quick Action",
+    "action": "Saved Media Channels configuration changes.",
+    "timestamp": "2026-12-26T10:55:11.520Z"
+  },
+  {
+    "id": "aud-1798282369751-n5l6",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Auto Role",
+    "actionType": "Update Auto Role Settings",
+    "action": "Saved Auto Role configuration changes.",
+    "timestamp": "2026-12-26T10:52:49.751Z"
+  },
+  {
+    "id": "aud-1798282288695-fsvz",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Auto Role",
+    "actionType": "Update Auto Role Settings",
+    "action": "Saved Auto Role configuration changes.",
+    "timestamp": "2026-12-26T10:51:28.695Z"
+  },
+  {
+    "id": "aud-1798282267979-m70o",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Auto Role",
+    "actionType": "Update Auto Role Settings",
+    "action": "Saved Auto Role configuration changes.",
+    "timestamp": "2026-12-26T10:51:07.979Z"
+  },
+  {
+    "id": "aud-1798281994989-4e2d",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Autoresponder",
+    "actionType": "Create Autoresponder",
+    "action": "Saved Autoresponder configuration changes.",
+    "timestamp": "2026-12-26T10:46:34.989Z"
+  },
+  {
+    "id": "aud-1798281919242-bbfu",
+    "guildId": "1581583840747454577",
+    "actor": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+    "actorId": "1378249225195880479",
+    "module": "Channels",
+    "actionType": "Channel Quick Action",
+    "action": "Updated channel \"antinuke-logs\".",
+    "timestamp": "2026-12-26T10:45:19.243Z"
+  }
+]

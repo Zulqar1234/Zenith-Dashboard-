@@ -1,0 +1,15 @@
+{
+  "team_mxvd6kuy_800576": [
+    {
+      "id": "tx_mxvd777a_04e242",
+      "teamId": "team_mxvd6kuy_800576",
+      "userId": "1378249225195880479",
+      "type": "deposit",
+      "amount": 100,
+      "prevBalance": 0,
+      "newBalance": 100,
+      "note": "Member deposit",
+      "at": 1797742049590
+    }
+  ]
+}

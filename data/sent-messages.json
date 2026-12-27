@@ -1,0 +1,632 @@
+[
+  {
+    "id": "msg-1798349382830-43162a",
+    "messageId": "msg-1798349382830-43162a",
+    "guildId": "1581583840747454577",
+    "templateId": "tpl-1798285855626-30",
+    "channelId": "1581583841611489406",
+    "mode": "send",
+    "allowMentions": false,
+    "allowedMentions": {
+      "parse": []
+    },
+    "attachmentName": "welcome-card.png",
+    "embedImageRef": "attachment://welcome-card.png",
+    "welcomeCardSize": "1024x420",
+    "draft": {
+      "channelId": "1581583841611489406",
+      "structureType": "embed-canvas",
+      "content": "Welcome {user} to **{server}**!",
+      "multiMessage": false,
+      "parts": [],
+      "authorName": "{username}",
+      "authorIconUrl": "/assets/aistudio/zenith_logo_512.png",
+      "title": "A new user has arrived!",
+      "titleUrl": "",
+      "description": "Hey :: {user}!\n\nwelcome\nPlease make sure to check out:\n{channel:server.rules}\n{channel:information}\n{channel:announcement}\n\nThank you for joining us!",
+      "color": "#FEE75C",
+      "footerText": "You are {ordinal} member!",
+      "footerIconUrl": "",
+      "includeTimestamp": true,
+      "thumbnailUrl": "/assets/aistudio/zenith_logo_512.png",
+      "imageUrl": "",
+      "standaloneBannerUrl": "",
+      "fields": [],
+      "buttons": [
+        {
+          "id": "btn-1798285855626-27",
+          "label": "Information",
+          "emoji": "🧭",
+          "url": "",
+          "row": 1,
+          "style": "link"
+        },
+        {
+          "id": "btn-1798285855626-28",
+          "label": "Rules",
+          "emoji": "📖",
+          "url": "",
+          "row": 1,
+          "style": "link"
+        },
+        {
+          "id": "btn-1798285855626-29",
+          "label": "Announcement",
+          "emoji": "📣",
+          "url": "",
+          "row": 1,
+          "style": "link"
+        }
+      ],
+      "allowMentions": false,
+      "welcomeBannerEnabled": true,
+      "welcomeCard": {
+        "bgType": "gradient",
+        "bgColor1": "#110d1b",
+        "bgColor2": "#7c2ae8",
+        "bgImageUrl": "",
+        "showAvatar": true,
+        "avatarShape": "circle",
+        "avatarSize": 142,
+        "glowColor": "#a855f7",
+        "line1": {
+          "text": "{username}",
+          "size": 42,
+          "color": "#ffffff"
+        },
+        "line2": {
+          "text": "Welcome to the server!",
+          "size": 32,
+          "color": "#f3f4f6"
+        },
+        "line3": {
+          "text": "{ordinal} member!",
+          "size": 30,
+          "color": "#e9d5ff"
+        }
+      },
+      "cv2Blocks": []
+    },
+    "sentAt": "2026-12-27T05:29:42.830Z"
+  },
+  {
+    "id": "msg-1798346182883-864028",
+    "messageId": "msg-1798346182883-864028",
+    "guildId": "1581583840747454577",
+    "templateId": "tpl-1798285855626-30",
+    "channelId": "1581583841611489406",
+    "mode": "send",
+    "allowMentions": false,
+    "allowedMentions": {
+      "parse": []
+    },
+    "attachmentName": "welcome-card.png",
+    "embedImageRef": "attachment://welcome-card.png",
+    "welcomeCardSize": "1024x420",
+    "draft": {
+      "channelId": "1581583841611489406",
+      "structureType": "embed-canvas",
+      "content": "Welcome {user} to **{server}**!",
+      "multiMessage": false,
+      "parts": [],
+      "authorName": "{username}",
+      "authorIconUrl": "/assets/aistudio/zenith_logo_512.png",
+      "title": "A new user has arrived!",
+      "titleUrl": "",
+      "description": "Hey :: {user}!\n\nwelcome\nPlease make sure to check out:\n{channel:server.rules}\n{channel:information}\n{channel:announcement}\n\nThank you for joining us!",
+      "color": "#FEE75C",
+      "footerText": "You are {ordinal} member!",
+      "footerIconUrl": "",
+      "includeTimestamp": true,
+      "thumbnailUrl": "/assets/aistudio/zenith_logo_512.png",
+      "imageUrl": "",
+      "standaloneBannerUrl": "",
+      "fields": [],
+      "buttons": [
+        {
+          "id": "btn-1798285855626-27",
+          "label": "Information",
+          "emoji": "🧭",
+          "url": "",
+          "row": 1,
+          "style": "link"
+        },
+        {
+          "id": "btn-1798285855626-28",
+          "label": "Rules",
+          "emoji": "📖",
+          "url": "",
+          "row": 1,
+          "style": "link"
+        },
+        {
+          "id": "btn-1798285855626-29",
+          "label": "Announcement",
+          "emoji": "📣",
+          "url": "",
+          "row": 1,
+          "style": "link"
+        }
+      ],
+      "allowMentions": false,
+      "welcomeBannerEnabled": true,
+      "welcomeCard": {
+        "bgType": "gradient",
+        "bgColor1": "#110d1b",
+        "bgColor2": "#7c2ae8",
+        "bgImageUrl": "",
+        "showAvatar": true,
+        "avatarShape": "circle",
+        "avatarSize": 142,
+        "glowColor": "#a855f7",
+        "line1": {
+          "text": "{username}",
+          "size": 42,
+          "color": "#ffffff"
+        },
+        "line2": {
+          "text": "Welcome to the server!",
+          "size": 32,
+          "color": "#f3f4f6"
+        },
+        "line3": {
+          "text": "{ordinal} member!",
+          "size": 30,
+          "color": "#e9d5ff"
+        }
+      },
+      "cv2Blocks": []
+    },
+    "sentAt": "2026-12-27T04:36:22.883Z"
+  },
+  {
+    "id": "msg-1798346174732-4ea5df",
+    "messageId": "msg-1798346174732-4ea5df",
+    "guildId": "1581583840747454577",
+    "templateId": "tpl-1798285855626-30",
+    "channelId": "1581583841611489406",
+    "mode": "send",
+    "allowMentions": false,
+    "allowedMentions": {
+      "parse": []
+    },
+    "attachmentName": "welcome-card.png",
+    "embedImageRef": "attachment://welcome-card.png",
+    "welcomeCardSize": "1024x420",
+    "draft": {
+      "channelId": "1581583841611489406",
+      "structureType": "embed-canvas",
+      "content": "Welcome {user} to **{server}**!",
+      "multiMessage": false,
+      "parts": [],
+      "authorName": "{username}",
+      "authorIconUrl": "/assets/aistudio/zenith_logo_512.png",
+      "title": "A new user has arrived!",
+      "titleUrl": "",
+      "description": "Hey :: {user}!\n\nwelcome\nPlease make sure to check out:\n{channel:server.rules}\n{channel:information}\n{channel:announcement}\n\nThank you for joining us!",
+      "color": "#FEE75C",
+      "footerText": "You are {ordinal} member!",
+      "footerIconUrl": "",
+      "includeTimestamp": true,
+      "thumbnailUrl": "/assets/aistudio/zenith_logo_512.png",
+      "imageUrl": "",
+      "standaloneBannerUrl": "",
+      "fields": [],
+      "buttons": [
+        {
+          "id": "btn-1798285855626-27",
+          "label": "Information",
+          "emoji": "🧭",
+          "url": "",
+          "row": 1,
+          "style": "link"
+        },
+        {
+          "id": "btn-1798285855626-28",
+          "label": "Rules",
+          "emoji": "📖",
+          "url": "",
+          "row": 1,
+          "style": "link"
+        },
+        {
+          "id": "btn-1798285855626-29",
+          "label": "Announcement",
+          "emoji": "📣",
+          "url": "",
+          "row": 1,
+          "style": "link"
+        }
+      ],
+      "allowMentions": false,
+      "welcomeBannerEnabled": true,
+      "welcomeCard": {
+        "bgType": "gradient",
+        "bgColor1": "#110d1b",
+        "bgColor2": "#7c2ae8",
+        "bgImageUrl": "",
+        "showAvatar": true,
+        "avatarShape": "circle",
+        "avatarSize": 142,
+        "glowColor": "#a855f7",
+        "line1": {
+          "text": "{username}",
+          "size": 42,
+          "color": "#ffffff"
+        },
+        "line2": {
+          "text": "Welcome to the server!",
+          "size": 32,
+          "color": "#f3f4f6"
+        },
+        "line3": {
+          "text": "{ordinal} member!",
+          "size": 30,
+          "color": "#e9d5ff"
+        }
+      },
+      "cv2Blocks": []
+    },
+    "sentAt": "2026-12-27T04:36:14.732Z"
+  },
+  {
+    "id": "msg-1798288287768-236f65",
+    "messageId": "msg-1798288287768-236f65",
+    "guildId": "1581583840747454577",
+    "templateId": "tpl-1798285855626-30",
+    "channelId": "1581583841611489406",
+    "mode": "send",
+    "allowMentions": false,
+    "allowedMentions": {
+      "parse": []
+    },
+    "attachmentName": "welcome-card.png",
+    "embedImageRef": "attachment://welcome-card.png",
+    "welcomeCardSize": "1024x420",
+    "draft": {
+      "channelId": "1581583841611489406",
+      "structureType": "embed-canvas",
+      "content": "Welcome {user} to **{server}**!",
+      "multiMessage": false,
+      "parts": [],
+      "authorName": "{username}",
+      "authorIconUrl": "/assets/aistudio/zenith_logo_512.png",
+      "title": "A new user has arrived!",
+      "titleUrl": "",
+      "description": "Hey :: {user}!\n\nwelcome\nPlease make sure to check out:\n{channel:server.rules}\n{channel:information}\n{channel:announcement}\n\nThank you for joining us!",
+      "color": "#FEE75C",
+      "footerText": "You are {ordinal} member!",
+      "footerIconUrl": "",
+      "includeTimestamp": true,
+      "thumbnailUrl": "/assets/aistudio/zenith_logo_512.png",
+      "imageUrl": "",
+      "standaloneBannerUrl": "",
+      "fields": [],
+      "buttons": [
+        {
+          "id": "btn-1798285855626-27",
+          "label": "Information",
+          "emoji": "🧭",
+          "url": "",
+          "row": 1,
+          "style": "link"
+        },
+        {
+          "id": "btn-1798285855626-28",
+          "label": "Rules",
+          "emoji": "📖",
+          "url": "",
+          "row": 1,
+          "style": "link"
+        },
+        {
+          "id": "btn-1798285855626-29",
+          "label": "Announcement",
+          "emoji": "📣",
+          "url": "",
+          "row": 1,
+          "style": "link"
+        }
+      ],
+      "allowMentions": false,
+      "welcomeBannerEnabled": true,
+      "welcomeCard": {
+        "bgType": "gradient",
+        "bgColor1": "#110d1b",
+        "bgColor2": "#7c2ae8",
+        "bgImageUrl": "",
+        "showAvatar": true,
+        "avatarShape": "circle",
+        "avatarSize": 142,
+        "glowColor": "#a855f7",
+        "line1": {
+          "text": "{username}",
+          "size": 42,
+          "color": "#ffffff"
+        },
+        "line2": {
+          "text": "Welcome to the server!",
+          "size": 32,
+          "color": "#f3f4f6"
+        },
+        "line3": {
+          "text": "{ordinal} member!",
+          "size": 30,
+          "color": "#e9d5ff"
+        }
+      },
+      "cv2Blocks": []
+    },
+    "sentAt": "2026-12-26T12:31:27.768Z"
+  },
+  {
+    "id": "msg-1798288275833-ddc45b",
+    "messageId": "msg-1798288275833-ddc45b",
+    "guildId": "1581583840747454577",
+    "templateId": "tpl-1798285855626-30",
+    "channelId": "1581583841611489406",
+    "mode": "send",
+    "allowMentions": false,
+    "allowedMentions": {
+      "parse": []
+    },
+    "attachmentName": "welcome-card.png",
+    "embedImageRef": "attachment://welcome-card.png",
+    "welcomeCardSize": "1024x420",
+    "draft": {
+      "channelId": "1581583841611489406",
+      "structureType": "embed-canvas",
+      "content": "Welcome {user} to **{server}**!",
+      "multiMessage": false,
+      "parts": [],
+      "authorName": "{username}",
+      "authorIconUrl": "/assets/aistudio/zenith_logo_512.png",
+      "title": "A new user has arrived!",
+      "titleUrl": "",
+      "description": "Hey :: {user}!\n\nwelcome\nPlease make sure to check out:\n{channel:server.rules}\n{channel:information}\n{channel:announcement}\n\nThank you for joining us!",
+      "color": "#FEE75C",
+      "footerText": "You are {ordinal} member!",
+      "footerIconUrl": "",
+      "includeTimestamp": true,
+      "thumbnailUrl": "/assets/aistudio/zenith_logo_512.png",
+      "imageUrl": "",
+      "standaloneBannerUrl": "",
+      "fields": [],
+      "buttons": [
+        {
+          "id": "btn-1798285855626-27",
+          "label": "Information",
+          "emoji": "🧭",
+          "url": "",
+          "row": 1,
+          "style": "link"
+        },
+        {
+          "id": "btn-1798285855626-28",
+          "label": "Rules",
+          "emoji": "📖",
+          "url": "",
+          "row": 1,
+          "style": "link"
+        },
+        {
+          "id": "btn-1798285855626-29",
+          "label": "Announcement",
+          "emoji": "📣",
+          "url": "",
+          "row": 1,
+          "style": "link"
+        }
+      ],
+      "allowMentions": false,
+      "welcomeBannerEnabled": true,
+      "welcomeCard": {
+        "bgType": "gradient",
+        "bgColor1": "#110d1b",
+        "bgColor2": "#7c2ae8",
+        "bgImageUrl": "",
+        "showAvatar": true,
+        "avatarShape": "circle",
+        "avatarSize": 142,
+        "glowColor": "#a855f7",
+        "line1": {
+          "text": "{username}",
+          "size": 42,
+          "color": "#ffffff"
+        },
+        "line2": {
+          "text": "Welcome to the server!",
+          "size": 32,
+          "color": "#f3f4f6"
+        },
+        "line3": {
+          "text": "{ordinal} member!",
+          "size": 30,
+          "color": "#e9d5ff"
+        }
+      },
+      "cv2Blocks": []
+    },
+    "sentAt": "2026-12-26T12:31:15.833Z"
+  },
+  {
+    "id": "msg-1798288269112-28864b",
+    "messageId": "msg-1798288269112-28864b",
+    "guildId": "1581583840747454577",
+    "templateId": "tpl-1798285855626-30",
+    "channelId": "1581583841611489406",
+    "mode": "send",
+    "allowMentions": false,
+    "allowedMentions": {
+      "parse": []
+    },
+    "attachmentName": "welcome-card.png",
+    "embedImageRef": "attachment://welcome-card.png",
+    "welcomeCardSize": "1024x420",
+    "draft": {
+      "channelId": "1581583841611489406",
+      "structureType": "embed-canvas",
+      "content": "Welcome {user} to **{server}**!",
+      "multiMessage": false,
+      "parts": [],
+      "authorName": "{username}",
+      "authorIconUrl": "/assets/aistudio/zenith_logo_512.png",
+      "title": "A new user has arrived!",
+      "titleUrl": "",
+      "description": "Hey :: {user}!\n\nwelcome\nPlease make sure to check out:\n{channel:server.rules}\n{channel:information}\n{channel:announcement}\n\nThank you for joining us!",
+      "color": "#FEE75C",
+      "footerText": "You are {ordinal} member!",
+      "footerIconUrl": "",
+      "includeTimestamp": true,
+      "thumbnailUrl": "/assets/aistudio/zenith_logo_512.png",
+      "imageUrl": "",
+      "standaloneBannerUrl": "",
+      "fields": [],
+      "buttons": [
+        {
+          "id": "btn-1798285855626-27",
+          "label": "Information",
+          "emoji": "🧭",
+          "url": "",
+          "row": 1,
+          "style": "link"
+        },
+        {
+          "id": "btn-1798285855626-28",
+          "label": "Rules",
+          "emoji": "📖",
+          "url": "",
+          "row": 1,
+          "style": "link"
+        },
+        {
+          "id": "btn-1798285855626-29",
+          "label": "Announcement",
+          "emoji": "📣",
+          "url": "",
+          "row": 1,
+          "style": "link"
+        }
+      ],
+      "allowMentions": false,
+      "welcomeBannerEnabled": true,
+      "welcomeCard": {
+        "bgType": "gradient",
+        "bgColor1": "#110d1b",
+        "bgColor2": "#7c2ae8",
+        "bgImageUrl": "",
+        "showAvatar": true,
+        "avatarShape": "circle",
+        "avatarSize": 142,
+        "glowColor": "#a855f7",
+        "line1": {
+          "text": "{username}",
+          "size": 42,
+          "color": "#ffffff"
+        },
+        "line2": {
+          "text": "Welcome to the server!",
+          "size": 32,
+          "color": "#f3f4f6"
+        },
+        "line3": {
+          "text": "{ordinal} member!",
+          "size": 30,
+          "color": "#e9d5ff"
+        }
+      },
+      "cv2Blocks": []
+    },
+    "sentAt": "2026-12-26T12:31:09.112Z"
+  },
+  {
+    "id": "msg-1798285863940-32a7ce",
+    "messageId": "msg-1798285863940-32a7ce",
+    "guildId": "1581583840747454577",
+    "templateId": "tpl-1798285855626-30",
+    "channelId": "1581583841611489406",
+    "mode": "send",
+    "allowMentions": false,
+    "allowedMentions": {
+      "parse": []
+    },
+    "attachmentName": "welcome-card.png",
+    "embedImageRef": "attachment://welcome-card.png",
+    "welcomeCardSize": "1024x420",
+    "draft": {
+      "channelId": "1581583841611489406",
+      "structureType": "embed-canvas",
+      "content": "Welcome {user} to **{server}**!",
+      "multiMessage": false,
+      "parts": [],
+      "authorName": "{username}",
+      "authorIconUrl": "/assets/aistudio/zenith_logo_512.png",
+      "title": "A new user has arrived!",
+      "titleUrl": "",
+      "description": "Hey :: {user}!\n\nwelcome\nPlease make sure to check out:\n{channel:server.rules}\n{channel:information}\n{channel:announcement}\n\nThank you for joining us!",
+      "color": "#FEE75C",
+      "footerText": "You are {ordinal} member!",
+      "footerIconUrl": "",
+      "includeTimestamp": true,
+      "thumbnailUrl": "/assets/aistudio/zenith_logo_512.png",
+      "imageUrl": "",
+      "standaloneBannerUrl": "",
+      "fields": [],
+      "buttons": [
+        {
+          "id": "btn-1798285855626-27",
+          "label": "Information",
+          "emoji": "🧭",
+          "url": "",
+          "row": 1,
+          "style": "link"
+        },
+        {
+          "id": "btn-1798285855626-28",
+          "label": "Rules",
+          "emoji": "📖",
+          "url": "",
+          "row": 1,
+          "style": "link"
+        },
+        {
+          "id": "btn-1798285855626-29",
+          "label": "Announcement",
+          "emoji": "📣",
+          "url": "",
+          "row": 1,
+          "style": "link"
+        }
+      ],
+      "allowMentions": false,
+      "welcomeBannerEnabled": true,
+      "welcomeCard": {
+        "bgType": "gradient",
+        "bgColor1": "#110d1b",
+        "bgColor2": "#7c2ae8",
+        "bgImageUrl": "",
+        "showAvatar": true,
+        "avatarShape": "circle",
+        "avatarSize": 142,
+        "glowColor": "#a855f7",
+        "line1": {
+          "text": "{username}",
+          "size": 42,
+          "color": "#ffffff"
+        },
+        "line2": {
+          "text": "Welcome to the server!",
+          "size": 32,
+          "color": "#f3f4f6"
+        },
+        "line3": {
+          "text": "{ordinal} member!",
+          "size": 30,
+          "color": "#e9d5ff"
+        }
+      },
+      "cv2Blocks": []
+    },
+    "sentAt": "2026-12-26T11:51:03.940Z"
+  }
+]

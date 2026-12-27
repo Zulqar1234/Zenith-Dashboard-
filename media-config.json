@@ -1,0 +1,37 @@
+{
+  "1581583840747454577": {
+    "enabled": false,
+    "channels": [
+      "1584091908492365897"
+    ],
+    "allowed": [
+      "images",
+      "videos",
+      "gifs",
+      "files"
+    ],
+    "allowedByChannel": {},
+    "whitelistRoles": [],
+    "whitelistUsers": [],
+    "punishAction": "none",
+    "warnLimit": 3,
+    "muteMinutes": 10,
+    "warningMessage": "{user}, only allowed media is permitted in this channel."
+  },
+  "1584152281010409585": {
+    "enabled": true,
+    "channels": [
+      "1584157965794017301"
+    ],
+    "allowed": [
+      "images",
+      "videos"
+    ],
+    "whitelistRoles": [],
+    "whitelistUsers": [],
+    "punishAction": "mute",
+    "warnLimit": 3,
+    "muteMinutes": 5,
+    "warningMessage": "<:1473933019214516234:1584100117072449547> **Media Channel Protection**\n<:1473933003616026634:1584100102937776240> {user}, this channel is restricted to media only. Please only send allowed types!\n\n**Allowed:** {allowed}\n**Blocked:** {blocked}"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "1581583840747454577": {
+    "channels": {
+      "1584148585010827264": {
+        "enabled": true,
+        "mode": "normal",
+        "currentCount": 2,
+        "lastUserId": "1378249225195880479",
+        "cooldownHours": 24,
+        "userLastCountAt": {
+          "1378249225195880479": 1798274438463
+        },
+        "lastCountMessage": {
+          "messageId": "1586302737027436678",
+          "number": 2,
+          "userId": "1378249225195880479",
+          "username": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+          "avatarURL": "https://cdn.discordapp.com/avatars/1378249225195880479/307e59371bb98258a647188c95d66b1e.png?size=256",
+          "isWebhookRepost": true
+        }
+      }
+    }
+  }
+}

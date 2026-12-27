@@ -1,0 +1,42 @@
+{
+  "1581583840747454577": {
+    "1378249225195880479": {
+      "username": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+      "avatarURL": "https://cdn.discordapp.com/avatars/1378249225195880479/307e59371bb98258a647188c95d66b1e.png?size=128",
+      "textXp": 358,
+      "voiceXp": 0,
+      "lastTextXpAt": 1798283104119,
+      "voiceStartedAt": null,
+      "voiceRemainderMs": 0,
+      "textXpDay": "2026-12-26",
+      "textXpToday": 1,
+      "recentTextHashes": [
+        {
+          "hash": "fbbd8a1ce69295c54aeab7a9aecd1dc8fd2136f33d22eb10df685d9d7042f602",
+          "timestamp": 1798283104119
+        }
+      ],
+      "voiceXpDay": "2026-12-17",
+      "voiceXpToday": 0
+    }
+  },
+  "1584152281010409585": {
+    "1378249225195880479": {
+      "username": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+      "avatarURL": "https://cdn.discordapp.com/avatars/1378249225195880479/307e59371bb98258a647188c95d66b1e.png?size=128",
+      "textXp": 16,
+      "voiceXp": 0,
+      "lastTextXpAt": 1797829172835,
+      "voiceStartedAt": null,
+      "voiceRemainderMs": 0,
+      "textXpDay": "2026-12-21",
+      "textXpToday": 1,
+      "recentTextHashes": [
+        {
+          "hash": "fdb0d70bcd057279790ee10646e06ab49903d4eed2a18254ee8d75d1ff9777b1",
+          "timestamp": 1797829172835
+        }
+      ]
+    }
+  }
+}

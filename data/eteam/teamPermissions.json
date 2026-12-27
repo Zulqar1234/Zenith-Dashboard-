@@ -1,0 +1,13 @@
+{
+  "team_mxvd6kuy_800576:1378249225195880479": {
+    "invite": true,
+    "kick": true,
+    "settings": true,
+    "viewBank": true,
+    "viewHistory": true,
+    "manageMissions": true,
+    "approveWithdraw": true,
+    "playGames": true,
+    "withdraw": true
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "1581583840747454577": [
+    {
+      "id": "ch-antinuke-logs",
+      "name": "antinuke-logs",
+      "type": "text",
+      "category": "UNCATEGORIZED",
+      "locked": false,
+      "hidden": false,
+      "nsfw": false,
+      "slowmode": 0
+    },
+    {
+      "id": "ch-general",
+      "name": "general",
+      "type": "text",
+      "category": "TEXT CHANNELS",
+      "locked": false,
+      "hidden": false,
+      "nsfw": false,
+      "slowmode": 0
+    },
+    {
+      "id": "ch-media",
+      "name": "media",
+      "type": "text",
+      "category": "TEXT CHANNELS",
+      "locked": false,
+      "hidden": false,
+      "nsfw": false,
+      "slowmode": 0
+    },
+    {
+      "id": "ch-lvlmsg",
+      "name": "lvlmsg",
+      "type": "text",
+      "category": "TEXT CHANNELS",
+      "locked": false,
+      "hidden": false,
+      "nsfw": false,
+      "slowmode": 0
+    },
+    {
+      "id": "ch-counting",
+      "name": "counting",
+      "type": "text",
+      "category": "TEXT CHANNELS",
+      "locked": false,
+      "hidden": false,
+      "nsfw": false,
+      "slowmode": 0
+    },
+    {
+      "id": "vc-general",
+      "name": "General",
+      "type": "voice",
+      "category": "VOICE CHANNELS",
+      "locked": false,
+      "hidden": false,
+      "nsfw": false,
+      "slowmode": 0
+    },
+    {
+      "id": "ch-mod-logs",
+      "name": "mod-logs",
+      "type": "text",
+      "category": "ZENITH LOGS",
+      "locked": true,
+      "hidden": false,
+      "nsfw": false,
+      "slowmode": 0
+    },
+    {
+      "id": "ch-message-logs",
+      "name": "message-logs",
+      "type": "text",
+      "category": "ZENITH LOGS",
+      "locked": true,
+      "hidden": false,
+      "nsfw": false,
+      "slowmode": 0
+    },
+    {
+      "id": "ch-member-logs",
+      "name": "member-logs",
+      "type": "text",
+      "category": "ZENITH LOGS",
+      "locked": true,
+      "hidden": false,
+      "nsfw": false,
+      "slowmode": 0
+    },
+    {
+      "id": "ch-role-logs",
+      "name": "role-logs",
+      "type": "text",
+      "category": "ZENITH LOGS",
+      "locked": true,
+      "hidden": false,
+      "nsfw": false,
+      "slowmode": 0
+    },
+    {
+      "id": "ch-channel-logs",
+      "name": "channel-logs",
+      "type": "text",
+      "category": "ZENITH LOGS",
+      "locked": true,
+      "hidden": false,
+      "nsfw": false,
+      "slowmode": 0
+    },
+    {
+      "id": "ch-server-logs",
+      "name": "server-logs",
+      "type": "text",
+      "category": "ZENITH LOGS",
+      "locked": true,
+      "hidden": false,
+      "nsfw": false,
+      "slowmode": 0
+    },
+    {
+      "id": "ch-voice-logs",
+      "name": "voice-logs",
+      "type": "text",
+      "category": "ZENITH LOGS",
+      "locked": true,
+      "hidden": false,
+      "nsfw": false,
+      "slowmode": 0
+    },
+    {
+      "id": "ch-invite-logs",
+      "name": "invite-logs",
+      "type": "text",
+      "category": "ZENITH LOGS",
+      "locked": true,
+      "hidden": false,
+      "nsfw": false,
+      "slowmode": 0
+    },
+    {
+      "id": "ch-ban-logs",
+      "name": "ban-logs",
+      "type": "text",
+      "category": "ZENITH LOGS",
+      "locked": true,
+      "hidden": false,
+      "nsfw": false,
+      "slowmode": 0
+    }
+  ]
+}

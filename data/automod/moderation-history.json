@@ -1,0 +1,281 @@
+[
+  {
+    "caseId": "MXR6MIV4-1100A1",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Code Block",
+    "executor": "Automod",
+    "reason": "Automod: Anti Code Block; requested delete, applied message deleted",
+    "timestamp": 1797489142528
+  },
+  {
+    "caseId": "MXR6MOAX-E98B13",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Code Block",
+    "executor": "Automod",
+    "reason": "Automod: Anti Code Block; requested delete, applied message deleted",
+    "timestamp": 1797489149577
+  },
+  {
+    "caseId": "MXR6N1XB-65D8C1",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Strikethrough",
+    "executor": "Automod",
+    "reason": "Automod: Anti Strikethrough; requested delete, applied message deleted",
+    "timestamp": 1797489167231
+  },
+  {
+    "caseId": "MXR6PQ0Q-383526",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Code Block",
+    "executor": "Automod",
+    "reason": "Automod: Anti Code Block; requested delete, applied message deleted",
+    "timestamp": 1797489291770
+  },
+  {
+    "caseId": "MXR6PT30-425ADE",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Code Block",
+    "executor": "Automod",
+    "reason": "Automod: Anti Code Block; requested delete, applied message deleted",
+    "timestamp": 1797489295740
+  },
+  {
+    "caseId": "MXR6RBR3-603643",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Strikethrough",
+    "executor": "Automod",
+    "reason": "Automod: Anti Strikethrough; requested delete, applied message deleted",
+    "timestamp": 1797489366592
+  },
+  {
+    "caseId": "MXR6THJQ-155B55",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Strikethrough",
+    "executor": "Automod",
+    "reason": "Automod: Anti Strikethrough; requested timeout, applied delete only",
+    "timestamp": 1797489467414
+  },
+  {
+    "caseId": "MXR6TJFZ-FD5E6A",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Code Block",
+    "executor": "Automod",
+    "reason": "Automod: Anti Code Block; requested timeout, applied delete only",
+    "timestamp": 1797489469871
+  },
+  {
+    "caseId": "MXR6TO7O-5A8546",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Bold",
+    "executor": "Automod",
+    "reason": "Automod: Anti Bold; requested timeout, applied delete only",
+    "timestamp": 1797489476052
+  },
+  {
+    "caseId": "MXR6TSA0-44F33C",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Italics",
+    "executor": "Automod",
+    "reason": "Automod: Anti Italics; requested timeout, applied delete only",
+    "timestamp": 1797489481320
+  },
+  {
+    "caseId": "MXR6TVLE-24A762",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Excessive Message Deletions",
+    "executor": "Automod",
+    "reason": "5 authored messages deleted within 60s; case MXR6TVLD-33FE0FA3",
+    "timestamp": 1797489485618
+  },
+  {
+    "caseId": "MXR6TVLW-84877A",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Strikethrough",
+    "executor": "Automod",
+    "reason": "Automod: Anti Strikethrough; requested timeout, applied delete only",
+    "timestamp": 1797489485636
+  },
+  {
+    "caseId": "MXR6U99R-D2D4AD",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Code Block",
+    "executor": "Automod",
+    "reason": "Automod: Anti Code Block; requested timeout, applied delete only",
+    "timestamp": 1797489503343
+  },
+  {
+    "caseId": "MXR6UBZK-402171",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Spoiler",
+    "executor": "Automod",
+    "reason": "Automod: Anti Spoiler; requested timeout, applied delete only",
+    "timestamp": 1797489506864
+  },
+  {
+    "caseId": "MXR6VE5N-F83FA8",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Italics",
+    "executor": "Automod",
+    "reason": "Automod: Anti Italics; requested timeout, applied delete only",
+    "timestamp": 1797489556331
+  },
+  {
+    "caseId": "MXR6VGSK-FDB0C7",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Spoiler",
+    "executor": "Automod",
+    "reason": "Automod: Anti Spoiler; requested timeout, applied delete only",
+    "timestamp": 1797489559748
+  },
+  {
+    "caseId": "MXR9CV45-79BB6F",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Caps",
+    "executor": "Automod",
+    "reason": "Automod: Anti Caps; requested timeout, applied delete only",
+    "timestamp": 1797493730693
+  },
+  {
+    "caseId": "MXRG3S7I-00F2A7",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Link",
+    "executor": "Automod",
+    "reason": "Automod: Anti Link; requested timeout, applied delete only",
+    "timestamp": 1797505064334
+  },
+  {
+    "caseId": "MXRG494I-135EA4",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Link",
+    "executor": "Automod",
+    "reason": "Automod: Anti Link; requested timeout, applied delete only",
+    "timestamp": 1797505086258
+  },
+  {
+    "caseId": "MXRGG3O0-85D050",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Link",
+    "executor": "Automod",
+    "reason": "Automod: Anti Link; requested timeout, applied delete only",
+    "timestamp": 1797505639057
+  },
+  {
+    "caseId": "MXRGGAU3-C3FA3E",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Link",
+    "executor": "Automod",
+    "reason": "Automod: Anti Link; requested timeout, applied delete only",
+    "timestamp": 1797505648347
+  },
+  {
+    "caseId": "MXRGGD24-A8CE23",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Link",
+    "executor": "Automod",
+    "reason": "Automod: Anti Link; requested timeout, applied delete only",
+    "timestamp": 1797505651229
+  },
+  {
+    "caseId": "MXRGGDBZ-211767",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Link",
+    "executor": "Automod",
+    "reason": "Automod: Anti Link; requested timeout, applied delete only",
+    "timestamp": 1797505651583
+  },
+  {
+    "caseId": "MXRHH7E9-3500D7",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Link",
+    "executor": "Automod",
+    "reason": "Automod: Anti Link; requested timeout, applied delete only",
+    "timestamp": 1797507370161
+  },
+  {
+    "caseId": "MXRHH7X7-F5CEF9",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Link",
+    "executor": "Automod",
+    "reason": "Automod: Anti Link; requested timeout, applied delete only",
+    "timestamp": 1797507370843
+  },
+  {
+    "caseId": "MXRJZMU8-231A48",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Link",
+    "executor": "Automod",
+    "reason": "Automod: Anti Link; requested timeout, applied delete only",
+    "timestamp": 1797511589216
+  },
+  {
+    "caseId": "MXRJZSXI-5CC6D3",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Link",
+    "executor": "Automod",
+    "reason": "Automod: Anti Link; requested timeout, applied delete only",
+    "timestamp": 1797511597110
+  },
+  {
+    "caseId": "MXRKBT1O-41EBC3",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Link",
+    "executor": "Automod",
+    "reason": "Automod: Anti Link; requested timeout, applied delete only",
+    "timestamp": 1797512157132
+  },
+  {
+    "caseId": "MXRKBVRC-BA3606",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Link",
+    "executor": "Automod",
+    "reason": "Automod: Anti Link; requested timeout, applied delete only",
+    "timestamp": 1797512160648
+  },
+  {
+    "caseId": "MXRKC3M9-7EC36B",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Link",
+    "executor": "Automod",
+    "reason": "Automod: Anti Link; requested timeout, applied delete only",
+    "timestamp": 1797512170833
+  },
+  {
+    "caseId": "MXRKCCT3-92ED99",
+    "guildId": "1581583840747454577",
+    "userId": "1378249225195880479",
+    "action": "AUTOMOD Anti Link",
+    "executor": "Automod",
+    "reason": "Automod: Anti Link; requested timeout, applied delete only",
+    "timestamp": 1797512182743
+  }
+]

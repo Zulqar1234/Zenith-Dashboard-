@@ -1,0 +1,16 @@
+{
+  "team_mxvd6kuy_800576:1378249225195880479": {
+    "teamId": "team_mxvd6kuy_800576",
+    "userId": "1378249225195880479",
+    "deposits": 100,
+    "withdrawals": 0,
+    "losses": 0,
+    "wins": 0,
+    "gamesPlayed": 0,
+    "withdrawLimit": null,
+    "betLimit": null,
+    "canPlayGames": true,
+    "lastActiveAt": 1797742049589,
+    "netContribution": 100
+  }
+}

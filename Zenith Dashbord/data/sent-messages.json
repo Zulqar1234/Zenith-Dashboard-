@@ -1,0 +1,192 @@
+[
+  {
+    "id": "msg-1798087869864-ff5cb2",
+    "messageId": "msg-1798087869864-ff5cb2",
+    "guildId": "1703948576120394857",
+    "templateId": "tpl-1798087849979-5",
+    "channelId": "ch-announcements",
+    "mode": "send",
+    "allowMentions": false,
+    "allowedMentions": {
+      "parse": []
+    },
+    "attachmentName": "welcome-card.png",
+    "embedImageRef": "attachment://welcome-card.png",
+    "welcomeCardSize": "1024x420",
+    "draft": {
+      "channelId": "ch-announcements",
+      "structureType": "canvas",
+      "content": "Welcome {user} to **{server}**!",
+      "multiMessage": false,
+      "parts": [],
+      "authorName": "",
+      "authorIconUrl": "",
+      "title": "dad",
+      "titleUrl": "",
+      "description": "",
+      "color": "#ff4d52",
+      "footerText": "",
+      "footerIconUrl": "",
+      "includeTimestamp": true,
+      "thumbnailUrl": "",
+      "imageUrl": "",
+      "standaloneBannerUrl": "",
+      "fields": [],
+      "buttons": [],
+      "allowMentions": false,
+      "welcomeBannerEnabled": true,
+      "welcomeCard": {
+        "bgType": "gradient",
+        "bgColor1": "#110d1b",
+        "bgColor2": "#7c2ae8",
+        "bgImageUrl": "",
+        "showAvatar": true,
+        "avatarShape": "circle",
+        "avatarSize": 142,
+        "glowColor": "#a855f7",
+        "line1": {
+          "text": "{username}",
+          "size": 42,
+          "color": "#ffffff"
+        },
+        "line2": {
+          "text": "Welcome to the server!",
+          "size": 32,
+          "color": "#f3f4f6"
+        },
+        "line3": {
+          "text": "{ordinal} member!",
+          "size": 30,
+          "color": "#e9d5ff"
+        }
+      },
+      "cv2Blocks": []
+    },
+    "sentAt": "2026-12-24T04:51:09.864Z"
+  },
+  {
+    "id": "msg-1798016030056-ccb873",
+    "messageId": "msg-1798016030056-ccb873",
+    "guildId": "1581583840747454577",
+    "templateId": null,
+    "channelId": "dm-preview",
+    "mode": "test-dm",
+    "allowMentions": false,
+    "allowedMentions": {
+      "parse": []
+    },
+    "attachmentName": "welcome-card.png",
+    "embedImageRef": "attachment://welcome-card.png",
+    "welcomeCardSize": "1024x420",
+    "draft": {
+      "channelId": "ch-welcome",
+      "structureType": "embed-canvas",
+      "content": "Welcome {user} to **{server}**!",
+      "title": "A new user has arrived!",
+      "description": "Welcome to Zenith!",
+      "color": "#FEE75C",
+      "footerText": "You are {ordinal} member!",
+      "includeTimestamp": true,
+      "welcomeBannerEnabled": true,
+      "welcomeCard": {
+        "bgType": "gradient",
+        "bgColor1": "#110d1b",
+        "bgColor2": "#7c2ae8",
+        "showAvatar": true
+      }
+    },
+    "sentAt": "2026-12-23T08:53:50.056Z"
+  },
+  {
+    "id": "msg-1798006004891-764494",
+    "messageId": "msg-1798006004891-764494",
+    "guildId": "1581583840747454577",
+    "templateId": null,
+    "channelId": "dm-preview",
+    "mode": "test-dm",
+    "allowMentions": false,
+    "allowedMentions": {
+      "parse": []
+    },
+    "draft": {
+      "channelId": "ch-1",
+      "structureType": "cv2",
+      "content": "",
+      "authorName": "",
+      "title": "Rules",
+      "description": "",
+      "color": "#9333ea",
+      "footerText": "",
+      "includeTimestamp": true,
+      "thumbnailUrl": "",
+      "imageUrl": "",
+      "fields": [],
+      "cv2Blocks": [
+        {
+          "id": "c1",
+          "type": "container",
+          "content": "",
+          "accentColor": "#9333ea",
+          "children": [
+            {
+              "id": "t1",
+              "type": "text",
+              "content": "## Rules"
+            },
+            {
+              "id": "b1",
+              "type": "buttons",
+              "content": "",
+              "buttons": [
+                {
+                  "id": "x",
+                  "label": "Terms",
+                  "url": "https://discord.com/terms"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "sentAt": "2026-12-23T06:06:44.891Z"
+  },
+  {
+    "id": "msg-1798003541128-ca6802",
+    "messageId": "msg-1798003541128-ca6802",
+    "guildId": "1581583840747454577",
+    "templateId": null,
+    "channelId": "dm-preview",
+    "mode": "test-dm",
+    "allowMentions": false,
+    "allowedMentions": {
+      "parse": []
+    },
+    "draft": {
+      "title": "DM Test",
+      "description": "Preview!",
+      "mode": "test-dm"
+    },
+    "sentAt": "2026-12-23T05:25:41.128Z"
+  },
+  {
+    "id": "msg-1798003541095-3877c3",
+    "messageId": "msg-1798003541095-3877c3",
+    "guildId": "1581583840747454577",
+    "templateId": null,
+    "channelId": "ch-general",
+    "mode": "update",
+    "allowMentions": false,
+    "allowedMentions": {
+      "parse": []
+    },
+    "draft": {
+      "channelId": "ch-general",
+      "title": "Smoke Test Updated",
+      "description": "Updated!",
+      "mode": "update",
+      "targetMessageId": "msg-1798003541095-3877c3"
+    },
+    "sentAt": "2026-12-23T05:25:41.113Z"
+  }
+]

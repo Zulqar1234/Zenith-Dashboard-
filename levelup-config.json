@@ -1,0 +1,16 @@
+{
+  "1581583840747454577": {
+    "enabled": true,
+    "channelId": "1584113136313831474",
+    "mode": "text",
+    "track": "both",
+    "message": "**Congratulations {user}!**\n**You've just advanced to {level}!<:hi:1576561526071107584>**\n**Stay active to climb the leaderboard and unlock all those awesome perks!**"
+  },
+  "1584152281010409585": {
+    "enabled": true,
+    "channelId": "1584158076418920599",
+    "mode": "text",
+    "track": "both",
+    "message": "**Congratulations {user}!**\n**You've just advanced to {level}!<:hi:1576561526071107584>**\n**Stay active to climb the leaderboard and unlock all those awesome perks!**"
+  }
+}

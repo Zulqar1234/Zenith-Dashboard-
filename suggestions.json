@@ -1,0 +1,124 @@
+{
+  "guilds": {
+    "1584152281010409585": {
+      "channelId": "1584171963738357831",
+      "updatedAt": 1797829153917
+    },
+    "1581583840747454577": {
+      "channelId": "1581588190400225390",
+      "updatedAt": 1797829604689
+    }
+  },
+  "suggestions": {
+    "SG-bc7c8a": {
+      "id": "SG-bc7c8a",
+      "guildId": "1584152281010409585",
+      "channelId": "1584171963738357831",
+      "messageId": "1584435123884138538",
+      "threadId": "1584435123884138538",
+      "authorId": "1378249225195880479",
+      "authorName": "itszngamer_6",
+      "authorAvatar": "https://cdn.discordapp.com/avatars/1378249225195880479/307e59371bb98258a647188c95d66b1e.png?size=256",
+      "content": "test Massage",
+      "imageUrl": null,
+      "status": "pending",
+      "reason": null,
+      "upvotes": [
+        "1378249225195880479"
+      ],
+      "downvotes": [],
+      "createdAt": 1797829173574
+    },
+    "SG-ef9963": {
+      "id": "SG-ef9963",
+      "guildId": "1581583840747454577",
+      "channelId": "1581588190400225390",
+      "messageId": "1584436999547527200",
+      "threadId": "1584436999547527200",
+      "authorId": "1378249225195880479",
+      "authorName": "itszngamer_6",
+      "authorAvatar": "https://cdn.discordapp.com/avatars/1378249225195880479/307e59371bb98258a647188c95d66b1e.png?size=256",
+      "content": "dawdawd",
+      "imageUrl": null,
+      "status": "pending",
+      "reason": null,
+      "upvotes": [],
+      "downvotes": [],
+      "createdAt": 1797829620769
+    },
+    "SG-5a35e5": {
+      "id": "SG-5a35e5",
+      "guildId": "1581583840747454577",
+      "channelId": "1581588190400225390",
+      "messageId": "1584437056929660929",
+      "threadId": "1584437056929660929",
+      "authorId": "1378249225195880479",
+      "authorName": "itszngamer_6",
+      "authorAvatar": "https://cdn.discordapp.com/avatars/1378249225195880479/307e59371bb98258a647188c95d66b1e.png?size=256",
+      "content": "fsefsefsefsefsefsefsef",
+      "imageUrl": null,
+      "status": "pending",
+      "reason": null,
+      "upvotes": [],
+      "downvotes": [],
+      "createdAt": 1797829634418
+    },
+    "SG-2c4997": {
+      "id": "SG-2c4997",
+      "guildId": "1581583840747454577",
+      "channelId": "1581588190400225390",
+      "messageId": "1584437104937537547",
+      "threadId": "1584437104937537547",
+      "authorId": "1378249225195880479",
+      "authorName": "itszngamer_6",
+      "authorAvatar": "https://cdn.discordapp.com/avatars/1378249225195880479/307e59371bb98258a647188c95d66b1e.png?size=256",
+      "content": "dawdadawdawd",
+      "imageUrl": null,
+      "status": "pending",
+      "reason": null,
+      "upvotes": [],
+      "downvotes": [],
+      "createdAt": 1797829645875
+    },
+    "SG-24f22d": {
+      "id": "SG-24f22d",
+      "guildId": "1584152281010409585",
+      "channelId": "1584171963738357831",
+      "messageId": "1584438036475674775",
+      "threadId": "1584438036475674775",
+      "authorId": "1378249225195880479",
+      "authorDisplayName": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+      "authorUsername": "itszngamer_6",
+      "authorName": "itszngamer_6",
+      "authorAvatar": "https://cdn.discordapp.com/avatars/1378249225195880479/307e59371bb98258a647188c95d66b1e.png?size=256",
+      "content": "Heloooo",
+      "imageUrl": null,
+      "status": "pending",
+      "reason": null,
+      "upvotes": [],
+      "downvotes": [],
+      "createdAt": 1797829866807
+    },
+    "SG-70a7ff": {
+      "id": "SG-70a7ff",
+      "guildId": "1584152281010409585",
+      "channelId": "1584171963738357831",
+      "messageId": "1584438249164636182",
+      "threadId": "1584438249164636182",
+      "authorId": "1378249225195880479",
+      "authorDisplayName": "!!! ✧  𝓘𝓽𝓼𝓩𝓝𝓖𝓪𝓶𝓮𝓻",
+      "authorUsername": "itszngamer_6",
+      "authorName": "itszngamer_6",
+      "authorAvatar": "https://cdn.discordapp.com/avatars/1378249225195880479/307e59371bb98258a647188c95d66b1e.png?size=256",
+      "content": "Test Massage",
+      "imageUrl": null,
+      "status": "pending",
+      "reason": null,
+      "upvotes": [
+        "1378249225195880479"
+      ],
+      "downvotes": [],
+      "createdAt": 1797829918686
+    }
+  }
+}

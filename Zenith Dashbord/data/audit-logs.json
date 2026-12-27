@@ -1,0 +1,295 @@
+[
+  {
+    "id": "aud-1798088001069-gs03",
+    "guildId": "1703948576120394857",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Custom Bot",
+    "actionType": "Modify Bot Profile",
+    "action": "Saved Custom Bot configuration changes.",
+    "timestamp": "2026-12-24T04:53:21.069Z"
+  },
+  {
+    "id": "aud-1798087975882-ewg8",
+    "guildId": "1703948576120394857",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Uploaded image \"Code_Generated_Image.png\" (1012 KB).",
+    "timestamp": "2026-12-24T04:52:55.884Z"
+  },
+  {
+    "id": "aud-1798087959538-x0w1",
+    "guildId": "1703948576120394857",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Saved Message Builder configuration changes.",
+    "timestamp": "2026-12-24T04:52:39.539Z"
+  },
+  {
+    "id": "aud-1798087869891-gqhf",
+    "guildId": "1703948576120394857",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Sent message to channel.",
+    "timestamp": "2026-12-24T04:51:09.891Z"
+  },
+  {
+    "id": "aud-1798087869873-s1om",
+    "guildId": "1703948576120394857",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Queued message \"dad\" to #ch-announcements.",
+    "timestamp": "2026-12-24T04:51:09.873Z"
+  },
+  {
+    "id": "aud-1798087849989-kagm",
+    "guildId": "1703948576120394857",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Created Visual Canvas template \"dad\".",
+    "timestamp": "2026-12-24T04:50:49.989Z"
+  },
+  {
+    "id": "aud-1798087775256-87ta",
+    "guildId": "1703948576120394857",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Created Embed Canvas template \"ddd\".",
+    "timestamp": "2026-12-24T04:49:35.256Z"
+  },
+  {
+    "id": "aud-1798016030065-04rg",
+    "guildId": "1581583840747454577",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Sent test DM preview \"A new user has arrived!\" to owner DM.",
+    "timestamp": "2026-12-23T08:53:50.065Z"
+  },
+  {
+    "id": "aud-1798015932444-w0vl",
+    "guildId": "1294827103948102938",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Custom Bot",
+    "actionType": "Modify Bot Profile",
+    "action": "Saved Custom Bot configuration changes.",
+    "timestamp": "2026-12-23T08:52:12.444Z"
+  },
+  {
+    "id": "aud-1798006004898-1b1s",
+    "guildId": "1581583840747454577",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Sent test DM preview \"Rules\" to owner DM.",
+    "timestamp": "2026-12-23T06:06:44.899Z"
+  },
+  {
+    "id": "aud-1798005830551-1xdw",
+    "guildId": "1581583840747454577",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Deleted template \"Rules\".",
+    "timestamp": "2026-12-23T06:03:50.552Z"
+  },
+  {
+    "id": "aud-1798005829466-n0py",
+    "guildId": "1581583840747454577",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Deleted template \"Rules\".",
+    "timestamp": "2026-12-23T06:03:49.466Z"
+  },
+  {
+    "id": "aud-1798005803958-sfur",
+    "guildId": "1581583840747454577",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Automod",
+    "actionType": "Update Automod Settings",
+    "action": "Saved Automod configuration changes.",
+    "timestamp": "2026-12-23T06:03:23.958Z"
+  },
+  {
+    "id": "aud-1798005274778-p0pa",
+    "guildId": "1581583840747454577",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Custom Bot",
+    "actionType": "Modify Bot Profile",
+    "action": "Saved Custom Bot configuration changes.",
+    "timestamp": "2026-12-23T05:54:34.778Z"
+  },
+  {
+    "id": "aud-1798003541131-gk1l",
+    "guildId": "1581583840747454577",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Sent test DM preview \"DM Test\" to owner DM.",
+    "timestamp": "2026-12-23T05:25:41.131Z"
+  },
+  {
+    "id": "aud-1798003541120-vl8u",
+    "guildId": "1581583840747454577",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Updated sent message \"Smoke Test Updated\" to #ch-general.",
+    "timestamp": "2026-12-23T05:25:41.120Z"
+  },
+  {
+    "id": "aud-1798003541105-k6xo",
+    "guildId": "1581583840747454577",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Queued message \"Smoke Test\" to #ch-general.",
+    "timestamp": "2026-12-23T05:25:41.105Z"
+  },
+  {
+    "id": "aud-1798003541038-yxvu",
+    "guildId": "1581583840747454577",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Uploaded image \"test_dot.png\" (0 KB).",
+    "timestamp": "2026-12-23T05:25:41.038Z"
+  },
+  {
+    "id": "aud-1798003325877-dvwg",
+    "guildId": "1492837465019283746",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Saved Message Builder configuration changes.",
+    "timestamp": "2026-12-23T05:22:05.877Z"
+  },
+  {
+    "id": "aud-1798003211658-265h",
+    "guildId": "1492837465019283746",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Added free preset template \"Server Features (CV2)\".",
+    "timestamp": "2026-12-23T05:20:11.658Z"
+  },
+  {
+    "id": "aud-1798003208438-pd9l",
+    "guildId": "1492837465019283746",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Saved Message Builder configuration changes.",
+    "timestamp": "2026-12-23T05:20:08.438Z"
+  },
+  {
+    "id": "aud-1798003172559-azx6",
+    "guildId": "1492837465019283746",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "actionType": "Update Message Builder",
+    "action": "Added free preset template \"Server Rules (CV2)\".",
+    "timestamp": "2026-12-23T05:19:32.559Z"
+  },
+  {
+    "id": "aud-1798002761659-fm7x",
+    "guildId": "1492837465019283746",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Custom Bot",
+    "actionType": "Modify Bot Profile",
+    "action": "Saved Custom Bot configuration changes.",
+    "timestamp": "2026-12-23T05:12:41.659Z"
+  },
+  {
+    "id": "aud-1797941030860-a8h6",
+    "guildId": "1581583840747454577",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Music",
+    "action": "Queued \"Astronomia\" (YouTube).",
+    "timestamp": "2026-12-22T12:03:50.860Z"
+  },
+  {
+    "id": "aud-1797941030846-0hxw",
+    "guildId": "1581583840747454577",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Channels",
+    "action": "Deleted channel \"smoke-test\".",
+    "timestamp": "2026-12-22T12:03:50.846Z"
+  },
+  {
+    "id": "aud-1797941030841-asxa",
+    "guildId": "1581583840747454577",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Channels",
+    "action": "Updated channel \"smoke-test\".",
+    "timestamp": "2026-12-22T12:03:50.841Z"
+  },
+  {
+    "id": "aud-1797941030834-s7kg",
+    "guildId": "1581583840747454577",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Channels",
+    "action": "Created text channel \"smoke-test\" in TEXT CHANNELS.",
+    "timestamp": "2026-12-22T12:03:50.834Z"
+  },
+  {
+    "id": "aud-1797940312255-qlra",
+    "guildId": "1703948576120394857",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "action": "Queued embed \"Server Update & Music Upgrade\" to #ch-announcements.",
+    "timestamp": "2026-12-22T11:51:52.255Z"
+  },
+  {
+    "id": "aud-1797940311578-sn95",
+    "guildId": "1703948576120394857",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "Message Builder",
+    "action": "Saved Message Builder configuration changes.",
+    "timestamp": "2026-12-22T11:51:51.578Z"
+  },
+  {
+    "id": "aud-1797937968175-83yr",
+    "guildId": "1581583840747454577",
+    "actor": "itszngamer_6",
+    "actorId": "1378249225195880479",
+    "module": "System",
+    "action": "Initialized Zenith dashboard configuration store.",
+    "timestamp": "2026-12-22T11:12:48.175Z"
+  }
+]

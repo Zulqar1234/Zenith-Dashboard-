@@ -1,0 +1,21 @@
+{
+  "team_mxvd6kuy_800576": {
+    "id": "team_mxvd6kuy_800576",
+    "guildId": "1581583840747454577",
+    "name": "SHADOW",
+    "tag": "SHDW",
+    "visibility": "public",
+    "ownerId": "1378249225195880479",
+    "xp": 5,
+    "level": 1,
+    "bankLimit": 50000000000,
+    "gamesEnabled": true,
+    "disabledGames": [],
+    "maxBet": 100000000,
+    "frozen": false,
+    "banned": false,
+    "disbanded": false,
+    "createdAt": 1797742020634,
+    "lastActiveAt": 1797742049592
+  }
+}
